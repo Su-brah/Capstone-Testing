@@ -2,10 +2,45 @@
 __pycache__/
 *.py[codz]
 *$py.class
-
+k_cpt2_backend_portal/
+assessment_report.pdf
+C:\Capstone\k_cpt2_diagnostics\diagnostic_report.pdf
+k_cpt2_diagnostics\diagnostic_report.pdf
 # C extensions
 *.so
+.vscode/
+whack-a-mole_game\Whack-a-Mole
+whack-a-mole_game
+# Generated logs and data
+*.log
+*.csv
+game_log.csv
+vision_log.csv
+session_data.csv
 
+# Generated reports
+*.pdf
+assessment_report.pdf
+diagnostic_report.pdf
+
+# Python virtual environments (if not already covered)
+venv/
+env/
+.venv/
+
+# IDE files (if not already covered)
+.vscode/
+.idea/
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# Build artifacts (for any future builds)
+build/
+dist/
+*.egg-info/
+session_data.csv
 # Distribution / packaging
 .Python
 build/
@@ -31,7 +66,7 @@ MANIFEST
 #  before PyInstaller builds the exe, so as to inject date/other infos into it.
 *.manifest
 *.spec
-
+venv/
 # Installer logs
 pip-log.txt
 pip-delete-this-directory.txt
